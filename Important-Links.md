@@ -1,0 +1,8 @@
+# Write from Scratch
+* [Build your own Text Editor](https://www.mattduck.com/build-your-own-text-editor.html)
+* [Building Git](https://shop.jcoglan.com/building-git/) This is a book which is an amazing resource
+
+# Neovim or Vim
+* [Build configuration using Lua](https://vonheikemen.github.io/devlog/tools/build-your-first-lua-config-for-neovim/)
+* [Vim Primer](https://danielmiessler.com/study/vim/)
+* [Using Netrw, vim's builtin file explorer](https://vonheikemen.github.io/devlog/tools/using-netrw-vim-builtin-file-explorer/)
