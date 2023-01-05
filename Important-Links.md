@@ -7,3 +7,6 @@
 * [Build configuration using Lua](https://vonheikemen.github.io/devlog/tools/build-your-first-lua-config-for-neovim/)
 * [Vim Primer](https://danielmiessler.com/study/vim/)
 * [Using Netrw, vim's builtin file explorer](https://vonheikemen.github.io/devlog/tools/using-netrw-vim-builtin-file-explorer/)
+
+# Understanding Concepts
+* [D-Bus](https://www.freedesktop.org/wiki/IntroductionToDBus/)
