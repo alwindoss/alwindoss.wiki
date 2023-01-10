@@ -12,3 +12,4 @@
 # Understanding Concepts
 * [D-Bus](https://www.freedesktop.org/wiki/IntroductionToDBus/)
 * [Understanding and administering systemd](https://docs.fedoraproject.org/en-US/quick-docs/understanding-and-administering-systemd/)
+* [Redis Explained](https://architecturenotes.co/redis/)
