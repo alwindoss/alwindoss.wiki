@@ -2,6 +2,7 @@
 * [Build your own Text Editor](https://www.mattduck.com/build-your-own-text-editor.html)
 * [Building Git](https://shop.jcoglan.com/building-git/) This is a book which is an amazing resource
 * [Write a shell in C](https://brennan.io/2015/01/16/write-a-shell-in-c/)
+* [Crafring Interpreters](http://craftinginterpreters.com/contents.html): Write an Interpreter from Scratch
 
 # Neovim or Vim
 * [Build configuration using Lua](https://vonheikemen.github.io/devlog/tools/build-your-first-lua-config-for-neovim/)
