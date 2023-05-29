@@ -1,5 +1,6 @@
 # Write from Scratch
 * [Build your own Text Editor](https://www.mattduck.com/build-your-own-text-editor.html)
+* [Hecto: Build your own text editor in Rust](https://www.flenker.blog/hecto/)
 * [Building Git](https://shop.jcoglan.com/building-git/) This is a book which is an amazing resource
 * [Write a shell in C](https://brennan.io/2015/01/16/write-a-shell-in-c/)
 * [Crafring Interpreters](http://craftinginterpreters.com/contents.html): Write an Interpreter from Scratch
