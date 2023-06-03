@@ -22,3 +22,4 @@
 
 # How To
 * [How to use golang.org/x/text package](https://phrase.com/blog/posts/internationalization-i18n-go/)
+* [Write your own X in Rust](https://github.com/osynavets/build-your-own-x-in-rust)
