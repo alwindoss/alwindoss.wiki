@@ -16,6 +16,7 @@
 * [D-Bus](https://www.freedesktop.org/wiki/IntroductionToDBus/)
 * [Understanding and administering systemd](https://docs.fedoraproject.org/en-US/quick-docs/understanding-and-administering-systemd/)
 * [Redis Explained](https://architecturenotes.co/redis/)
+* [A tour of the kubernetes source code](https://developer.ibm.com/articles/a-tour-of-the-kubernetes-source-code/)
 
 # Cool stuff
 * [How to build a chrome extension](https://youtu.be/Zt_6UXvoKHM)
