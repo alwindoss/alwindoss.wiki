@@ -20,6 +20,7 @@
 * [A tour of the kubernetes source code](https://developer.ibm.com/articles/a-tour-of-the-kubernetes-source-code/)
 * [A few things I've learned about Kubernetes](https://jvns.ca/blog/2017/06/04/learning-about-kubernetes/)
 * [System Design](https://github.com/JohnCrickett/SystemDesign)
+* [Cryptography with Go](https://leanpub.com/gocrypto)
 
 # Cool stuff
 * [How to build a chrome extension](https://youtu.be/Zt_6UXvoKHM)
