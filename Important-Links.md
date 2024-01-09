@@ -29,3 +29,4 @@
 * [How to use golang.org/x/text package](https://phrase.com/blog/posts/internationalization-i18n-go/)
 * [Write your own X in Rust](https://github.com/osynavets/build-your-own-x-in-rust)
 * [Writing network drivers in Go](https://www.net.in.tum.de/fileadmin/bibtex/publications/theses/2018-ixy-go.pdf)
+* [Golang Startup Kit for SaaS](https://saasstartupkit.com/)
