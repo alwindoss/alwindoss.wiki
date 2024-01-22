@@ -6,6 +6,7 @@
 * [Crafring Interpreters](http://craftinginterpreters.com/contents.html): Write an Interpreter from Scratch
 * [Writing Interpreters in Rust](https://rust-hosted-langs.github.io/book/introduction.html): A Guide
 * [Implement TCP in Rust](https://www.youtube.com/watch?v=bzja9fQWzdA&list=PLqbS7AVVErFivDY3iKAQk3_VAm8SXwt1X): A Youtube playlist
+* [Writing a filesystem from Scratch in Rust](https://blog.carlosgaldino.com/writing-a-file-system-from-scratch-in-rust.html): A Blog
 
 # Neovim or Vim
 * [Build configuration using Lua](https://vonheikemen.github.io/devlog/tools/build-your-first-lua-config-for-neovim/)
