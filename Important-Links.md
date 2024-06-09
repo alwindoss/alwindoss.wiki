@@ -32,3 +32,4 @@
 * [Write your own X in Rust](https://github.com/osynavets/build-your-own-x-in-rust)
 * [Writing network drivers in Go](https://www.net.in.tum.de/fileadmin/bibtex/publications/theses/2018-ixy-go.pdf)
 * [Golang Startup Kit for SaaS](https://saasstartupkit.com/)
+* [How to setup Bootstrap with Rails 7](https://gist.github.com/rubyandcoffee/592cdf13586548a7a26c30adeeb7adc2)
