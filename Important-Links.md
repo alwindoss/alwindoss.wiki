@@ -14,6 +14,7 @@
 * [Vim Primer](https://danielmiessler.com/study/vim/)
 * [Using Netrw, vim's builtin file explorer](https://vonheikemen.github.io/devlog/tools/using-netrw-vim-builtin-file-explorer/)
 * [Top Neovim Plugins](https://hannadrehman.com/top-neovim-plugins-for-developers-in-2022)
+* [Write a neovim plugin from scratch - ToDo manager](https://www.linode.com/docs/guides/write-a-neovim-plugin-with-lua/)
 
 # Understanding Concepts
 * [D-Bus](https://www.freedesktop.org/wiki/IntroductionToDBus/)
