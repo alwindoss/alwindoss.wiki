@@ -27,6 +27,7 @@
 
 # Cool stuff
 * [How to build a chrome extension](https://youtu.be/Zt_6UXvoKHM)
+* [Project based learning](https://github.com/practical-tutorials/project-based-learning)
 
 # How To
 * [How to use golang.org/x/text package](https://phrase.com/blog/posts/internationalization-i18n-go/)
