@@ -17,13 +17,20 @@
 * [Write a neovim plugin from scratch - ToDo manager](https://www.linode.com/docs/guides/write-a-neovim-plugin-with-lua/)
 
 # Understanding Concepts
-* [D-Bus](https://www.freedesktop.org/wiki/IntroductionToDBus/)
-* [Understanding and administering systemd](https://docs.fedoraproject.org/en-US/quick-docs/understanding-and-administering-systemd/)
-* [Redis Explained](https://architecturenotes.co/redis/)
+## Kubernetes
 * [A tour of the kubernetes source code](https://developer.ibm.com/articles/a-tour-of-the-kubernetes-source-code/)
 * [A few things I've learned about Kubernetes](https://jvns.ca/blog/2017/06/04/learning-about-kubernetes/)
-* [System Design](https://github.com/JohnCrickett/SystemDesign)
+
+## Linux
+* [D-Bus](https://www.freedesktop.org/wiki/IntroductionToDBus/)
+* [Understanding and administering systemd](https://docs.fedoraproject.org/en-US/quick-docs/understanding-and-administering-systemd/)
+
+## Cryptography
 * [Cryptography with Go](https://leanpub.com/gocrypto)
+
+## Distributed systems
+* [Redis Explained](https://architecturenotes.co/redis/)
+* [System Design](https://github.com/JohnCrickett/SystemDesign)
 
 # Cool stuff
 * [How to build a chrome extension](https://youtu.be/Zt_6UXvoKHM)
