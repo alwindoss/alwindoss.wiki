@@ -44,3 +44,4 @@
 * [Golang Startup Kit for SaaS](https://saasstartupkit.com/)
 * [How to setup Bootstrap with Rails 7](https://gist.github.com/rubyandcoffee/592cdf13586548a7a26c30adeeb7adc2)
 * [Golang with TLS](https://github.com/denji/golang-tls)
+* [VueJs with JWT Refresh Tokens](https://jasonwatmore.com/vue-3-pinia-jwt-authentication-with-refresh-tokens-example-tutorial)
