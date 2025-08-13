@@ -46,3 +46,5 @@
 * [Golang with TLS](https://github.com/denji/golang-tls)
 * [VueJs with JWT Refresh Tokens](https://jasonwatmore.com/vue-3-pinia-jwt-authentication-with-refresh-tokens-example-tutorial)
 * [How to build MCP server with Golang](https://hackernoon.com/i-built-a-custom-mcp-server-in-golang-to-make-claude-smarterheres-how)
+* [How to create Hugo theme](https://bit-101.com/blog/posts/2023-12-30/hugo-themes-part-1/)
+
