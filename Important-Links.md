@@ -48,6 +48,7 @@
 * [How to build MCP server with Golang](https://hackernoon.com/i-built-a-custom-mcp-server-in-golang-to-make-claude-smarterheres-how)
 * [How to create Hugo theme](https://bit-101.com/blog/posts/2023-12-30/hugo-themes-part-1/)
 * [How to use `go tool`](https://www.jvt.me/posts/2025/01/27/go-tools-124/)
+* [Disable Inlay hints in Lazyvim](https://github.com/LazyVim/LazyVim/discussions/3191#discussioncomment-13824361)
 
 # Learn
 * [Learn Zig](https://www.openmymind.net/learning_zig/)
