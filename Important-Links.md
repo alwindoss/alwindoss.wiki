@@ -52,4 +52,6 @@
 
 # Learn
 * [Learn Zig](https://www.openmymind.net/learning_zig/)
+* [Beej's guide to networking](https://beej.us/guide/bgnet/html/split/)
+* [Other Beej guides](https://beej.us/guide/)
 
