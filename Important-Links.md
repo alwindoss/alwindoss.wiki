@@ -50,6 +50,7 @@
 * [How to use `go tool`](https://www.jvt.me/posts/2025/01/27/go-tools-124/)
 * [Disable Inlay hints in Lazyvim](https://github.com/LazyVim/LazyVim/discussions/3191#discussioncomment-13824361)
 * [How query engines work](https://howqueryengineswork.com/00-introduction.html)
+* [How to send SMS using Android phone using https SMS](https://github.com/NdoleStudio/httpsms)
 
 # Learn
 * [Learn Zig](https://www.openmymind.net/learning_zig/)
